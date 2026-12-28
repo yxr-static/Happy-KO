@@ -1,0 +1,6 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# Plain HTML/CSS/JS site: there is nothing to install or compile, so no build
+# command is set. Netlify publishes this folder as is.
+[build]
+  publish = "katherinne"
